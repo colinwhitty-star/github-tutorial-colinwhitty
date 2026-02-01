@@ -16,6 +16,8 @@ int main() {
     cout << "Enter the second number: ";
     cin >> num2;
 
+
+
     switch (operation) {
         case '+':
             result = num1 + num2;
@@ -30,6 +32,10 @@ int main() {
             cout << "Result: " << result << endl;
             break;
         case '/':
+            if (num2 == 0) {
+                cerr << "Error: division by zero"; 
+                exit(1);
+            }
             result = num1 / num2;  // No check for dividing by 0
             cout << "Result: " << result << endl;
             break;
